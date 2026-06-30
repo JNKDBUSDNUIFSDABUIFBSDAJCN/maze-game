@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url('maze 4.png') no-repeat center center / cover;
+  color: white;
+  text-align: center;
+}
+
+.result-card {
+  background: #000;
+  padding: 30px;
+  border-radius: 20px;
+  width:75%;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 2.4rem;
+}
+
+p {
+  margin: 12px 0;
+  font-size: 1.1rem;
+}
+
+.score {
+  margin: 20px 0;
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+}
+
+.button-row {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.button-row a {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 10px;
+  color: #000;
+  background: #fff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.button-row a:hover {
+  background: #f2f2f2;
+}
